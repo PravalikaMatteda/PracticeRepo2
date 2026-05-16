@@ -20,6 +20,7 @@ public class BaseTest {
 	@BeforeMethod(alwaysRun=true)
 	public void initializePages()
 	{
+		System.out.println("Initializing pages");
 		WebDriver driver = new BasePage().getDriver();
 		loginActions = new LoginActions(driver);
 	}
